@@ -1,0 +1,295 @@
+%PDF-1.4
+%“Œ‹ž ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 7 0 R /F4 20 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 32 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 31 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://docs.unity.com/en-us/engine/6000.0/manual/xr/configuring-project-for/meta-quest-develop)
+>> /Border [ 0 0 0 ] /Rect [ 78.14402 596.7461 187.5384 605.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+6 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://iwsdk.dev/guides/02-testing-experience.html)
+>> /Border [ 0 0 0 ] /Rect [ 193.8768 596.7461 295.6636 605.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Courier /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+8 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://developers.meta.com/vr/blog/immersive-web-sdk-1-0/)
+>> /Border [ 0 0 0 ] /Rect [ 87.00562 434.7461 157.5488 443.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+9 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://iwsdk.dev/)
+>> /Border [ 0 0 0 ] /Rect [ 163.8872 434.7461 246.674 443.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+10 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/meta/immersive-web-sdk)
+>> /Border [ 0 0 0 ] /Rect [ 253.0124 434.7461 312.1404 443.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+11 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://developers.meta.com/vr/documentation/web/webxr-overview/)
+>> /Border [ 0 0 0 ] /Rect [ 318.4788 434.7461 376.7556 443.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+12 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://docs.unity.com/en-us/engine/6000.0/manual/xr/configuring-project-for/meta-quest-develop)
+>> /Border [ 0 0 0 ] /Rect [ 87.00562 329.7461 168.09 338.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+13 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://developers.meta.com/vr/documentation/unity/unity-xr-plugin/)
+>> /Border [ 0 0 0 ] /Rect [ 174.4284 329.7461 283.4048 338.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 33 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 31 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://developers.openai.com/api/docs/guides/voice-webrtc)
+>> /Border [ 0 0 0 ] /Rect [ 80.68242 505.7461 170.2256 514.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/Viid21/Conversational-AI-npc-Unity)
+>> /Border [ 0 0 0 ] /Rect [ 202.2088 364.8261 246.1756 375.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+17 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://forum.babylonjs.com/t/devlog-metastar-a-shared-browser-world-where-ai-npcs-walk-up-to-you-talk-first-and-remember-you-webxr-colyseus-pc-mobile-quest/64256)
+>> /Border [ 0 0 0 ] /Rect [ 232.3756 287.8261 261.006 298.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+18 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/itsvari/ariadne)
+>> /Border [ 0 0 0 ] /Rect [ 251.3 238.8261 295.2668 249.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+19 0 obj
+<<
+/Annots [ 15 0 R 16 0 R 17 0 R 18 0 R ] /Contents 34 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 31 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+20 0 obj
+<<
+/BaseFont /ZapfDingbats /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://developers.meta.com/vr/documentation/web/webxr-overview/)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 241.7461 144.0208 250.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://developers.meta.com/vr/blog/immersive-web-sdk-1-0/)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 230.7461 168.9412 239.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://iwsdk.dev/guides/02-testing-experience.html)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 219.7461 184.9924 228.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/meta/immersive-web-sdk)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 208.7461 136.4208 217.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://docs.unity.com/en-us/engine/6000.0/manual/xr/configuring-project-for/meta-quest-develop)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 197.7461 166.418 206.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://developers.meta.com/vr/documentation/unity/unity-xr-plugin/)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 186.7461 138.9592 195.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://developers.openai.com/api/docs/guides/voice-webrtc)
+>> /Border [ 0 0 0 ] /Rect [ 57.02362 175.7461 125.8644 184.8661 ] /Subtype /Link /Type /Annot
+>>
+endobj
+28 0 obj
+<<
+/Annots [ 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R ] /Contents 35 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 31 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
+endobj
+29 0 obj
+<<
+/PageMode /UseNone /Pages 31 0 R /Type /Catalog
+>>
+endobj
+30 0 obj
+<<
+/Author (\(anonymous\)) /CreationDate (D:20261224225731+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261224225731+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (MonzAI! Technical Dossier) /Trapped /False
+>>
+endobj
+31 0 obj
+<<
+/Count 4 /Kids [ 4 0 R 14 0 R 19 0 R 28 0 R ] /Type /Pages
+>>
+endobj
+32 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 846
+>>
+stream
+Gat=hDf=>`&B<W!.;l?/VUbA>3%l^T=!S,'\CEY5N=.3,'G;0J-gfCOS3R4aB[]4=,l;WV4MNtI!Q@:(T<fiZKn]+K#)n1_"t#004+tOqIWgNE1c@UXiBdhnZ&#nf0_sMG5qt^:cl=;YMT%W2,q(2K=*mRX9KV#$;93Y/j@!b\7=]q4.1f3BbW1oGn,_99Cl<7"K[`nP>se9t4SmVJ]Rr_7$#J&)*Y%tZ+^C&*dm5a'QFS9"'2H+;!;6ZMO.kcdAk@j+LO%QZkUkM,A#$/`LajTYbn/Xa!BO\,!90c9Ob*UB%6%gM,it.Y$8PRF^Z$ALJ0\l!/CHqdR,boO\"7dNcORF"_/Ci5@SbB;=WW:.>_Hjc3f?Aue"WO_OZ\RmQXI!1\5%@:e&9g`JtR""!071[h@Ct,%_FGeHGb;^3'd>;6=nY11VoKraW\NSJH-l53QK?c_lOk_'3oWr3r>NGREJuEXOfWfRpekM^@F]&PjO2-k'iUKT?7k.7c]e)JJ_83aj)EZgOT=fI)E\_7<ds'<<iCp#O-Q"Q9NQC41LouWi4'^?$VePl`/b8Z:ZnXeV="X!D`I)5_Nr1*bjIN42R!>Oa8=8).IcbA$WckK#fa**i6`$p(qi>EX.M^T0)*@7F58L,sDZ$ota!rPR_,7msRAMnu=76.NS:(ok/_NgN-rfTDd!G/-T9M93:p*"9<#uZKb:X$86(;KDV9KL!aTu0*"X_nst,2Mn)D0#IbZ5"<82krc7GYX!7:65"kp,Q(X)78=Gauk!lc[@:j!h>.i$(p0<849eni'Y@%\]G:Xu5CR2&>Gk1ONE'-\to^UG`n/dW[8`(R^L!CcNPZQ*~>endstream
+endobj
+33 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2000
+>>
+stream
+Gatm;gN)%,&:O:SCnK]D$6rkF8a]6AfM47til"``9ZJe?"jq!3J-JTUn^mLd5g`IKf?0'=)4MFMp[$o+fk!^&r.aWX[Np/VUDIPdKb;QF'IH+4ZZgLP41I9V7YC\b7)<ON`IjP0EBK0a"1i_uTP4rAr?tDc8to])Nmf^7BojT+1t[%Pd.Etg5@j)Tc?PGHp_a\[Z;CtWIQWW7Z8lh/>DSi6BGABVR\VcEdc()p%t>WrI\Fpj#%jd:hgUs*5(6!LkL8\VoYNhQOs#^8W#qj3C%`@fIV#FHQBQb/VqZBiNMW6YI^aLQU)9b90M9e*C#eRPLSH+).0t?*&3:Ghr%!Fa-#ELu=[_59EtH<\K#?2P.B0;"Q#tKrWYUgXC+cq;r"qhO]Eoc%Un\W:'D_P0d3t!/KE$IXUL</&KJX1mUNSmdZ$/QVP;Q"4EM\Yld`O&GC'BFiM6P[@Wb#Hp<fh.TS'ku!bEm9KZNWX_=dFcC&QD"oBsCs*YmP)sXjfD?6S45UM9JYiW`h#DO(rH2S-dijiCC.);cU';:F0#/bR5_6lVK/Baf:T8E/6;]@17A],G97DC7/d7Qs=(kaqQA$:$:;h&p`W!o#TJs1fpK[\l3S!6OXlPMF(,cQcK92,d85iH=Z,3UFHFpOp[IGI>;V](.emM;Ud65.T<'<_;iS'%S(m+;AdcVTX*N]+I5pX)VDt?WIipq;R?NKeB?20.S1`AeYMer]J7/?/Z;XCY/S7[AA+sBU$h?ePsPOlQrFp&<iTiUda0'P!I`P!rf2NE4osdhR#9d(7*3VVlb3!9DD/SRNi+i`s6cWc0910uNH5aRe]"(g%Ssf4:OWNLi(.sO1G7"aW_11l]eXBTU3-r"26U88%iO$`2KZ+<j+TfZEnM-j5-PBS:(^K1Dd5_rb-bEW>=N4D6]4E\<*!U);)8,r>8b5MI$ogpZ/HqMX^DgUcM:?j;0/ZcV9>b(JIY[[?X)"?f-FX5qoBMSK[tnRm6H3;RAbLXI'Ed1#NK?I1Y[Kp33IuZPJK,,+D#^!TMmh#n0d.@bRG[$_dNm]dGYsEd1JCR+CI$$:_E+Q2[Eb6]Zq2N15^g.,$2'(,mr#IHRR2E#QE&5D\A*lo$hW=Ah^9-:8`TJmRWnj8"K"0^bjo;$:Foc1p2us"3"^q=I7JH5iUa'os[f;XU=P^,iN/S^@G2-jOe,3MnJn46-oJ69U8>;;02q'-C7`)h92^WK1iZMmZ,_[p)fHpb;ejp&6-%PkVTd>lM3d"W]oE[k8Ofp-Y\.Oj.u`*^f=]!QOF.bBt6#K9hR9ti7F<8dO3QL.Cal$;dEOI>B)OVf5&E`27MR2T<:T$\l(CB]=(TAIoXFqZ_EkoB5WmTWt#i[qVpm./n*?k[HMlV6HtF#Y$e6I,#R:ok=Kkbp\KQYSH<\k"J&JmS"1fu?61*9!p9fbBJb$>m;s1jjHb:L'_$q?d%Y7")l2fVp@74S7bB63aj)h%<AJ7>CeL^;m<eb9?8[#Rf17rXA;]+3!.dNZkA2iI.DI$b:69%$IFh[2j8*G6CiGTVMK>e>kBJV[D`+?Mr`$NUo<B40TdaZO.V%QMFdp=s6c/"6kathg.?[N:b4jmH?>hjRjcVAL"WG3MF^*,*]duRb(:Xh.0#.ia?ca;kZoq.4p-,#>^(g0/]ld\jX`WCOf^JH%eSgqXI2V`NA\e80P.1>8oq]>e3IU#Ne2P'RFC%T<p#9rsEAH244Qf+ra)BjB:iP\T*epiSh5<P#)2YZ;Ctqc&^A`JnUa\KA^CX5:?8H-Kar,Wp#/9c+[@Y?d]-"(]?8lJmmQVCjF0QpA?(mt'hLs2eI4UglBc_pW,pD7LEe1(=:+tDJG2Z/Jc&bX2@.R:tm\P*55=AI_4=+:>;";TB`['klBI.(('m6**78m(Hh2A5(0)8Gbc'8o?R(LnoeooG_mN"WVkK6oo1jDZ8G@4i!%JMlSmB/)]"59l^h\LpVh="b6;WI-$-i1O',+"h?T<;Q_p]m`c\Ms~>endstream
+endobj
+34 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2452
+>>
+stream
+GauHL?$"c1'n,h[\:'7hOVrV)P+3oOEE_fjNn;io3uu($,c"g@&mPLf2ZEA4(Eb.e[SoocBeg>`,'Z>u4nh2RL%lUtJ+JQ]Y=j3=+egB^jdMo#883?<(X&T2O+R0a>g+Xacf8Q):p<K&nT7C4IljZE)?jQ>A20p#0T?k$Jh!4dBb4)74t>gbW&HqNlgrMKOCn8D,916h'P(XXLgt0Yr'Jng3')oZ6'>ho7a$[L5CU3CkLnshkWX`Pji.&QY:n5JY3>h^]=Z7E>Q8]5##QAY@@[:aQG:i<0C3f<EZ,-Rp=O8gGP#OD5G"G=;9Z<oQtKQTZ>k$(ffVtQ$6igmUlId<hkUf]b/W=fLacMH%H<%6E1@('?>h.3g9uUU2eSJ<]Kb^H>>4ei8(2:GTe3N&>nG>gGW(!857?U;KSUC0hdmVA[BAaXR>+\a>T+hjV+DT9ku914X/XO$/5&\V=j'iJ[FJ77OgUoMfTJp0da+I@QK!FDW<Jl2Pu5,YZu5!oSNFb":.^_(8%OsQQH'rWVbA_BQ$"6S<Gs4[lDCm5n^GA6K<qAR9"%3+`B+ROaEFU*>b!cOF)8N-<Nd]B4bsF+]&)EeDdYndbo&BbhWe@1P(pW^RmN5k7bYXjUtLQD$/gYS&0U-e:`)=Y/#0%?pW3jB&<4bNN8<MYXigG^E\<SjZr()>alpJPS7&CUc=Lo+@O^XT3mo21]QY+=KSbEk<'T;B;:8XW[B_2kDua3Vi?Pudib44397#C_O*L@=]R$Yi%P'Kl(q!8_fdCS(P;K)A9*BrVX-K^(Y.<Er.@fj\oINa#3&uL1XY0dINmIH(NG>k1KARY4or/=3&,+%cFnH>+'QeM>M>e#k1pUAYHpQk*&Q&MUkl(:_cK-jZJ-hWn3O/G!b(&0f,;9Q4)dE:IOX.L>#Z`fc=Z%*/^u=GrqcS6bG9K];WZc"6/Id6;K///cKr>aNI\q?B[gKGaJMk5D@#+i[8rOq1%KY],Ld4ftia:=6RF'4ko>:sPI5=kj-kkT$FY1s(e3/(Qc4@/:!VI:-gBi76n:4opeK/#GGiOd*K?06s!;`VbjOMV,@F-I":V!h&S'F#Zr@1mXbOYgfMPF7Ln13b-b^ikM'S1*0>)'&CV;)@&j*?KM=^&60%oeguE%2$#o.^Jl"le*YkP3<2m1Un'8)(ig9?JBpXr_qp/j";t6jW*dVa^c@NgjH@s2#KP3ml(Tn0.:5(fWX7o<RZjD\AR>@]N&&f*ECjp3XdmS[TB]AaO[e.#)mbSdS#en0WMlN"pIYg&f7/YAQA&7/eimG=j_Zh%$C#6_K9b&mK@2r#3a8D-OF55cb+?6_UkK#IZulf']E'dJHBibon2<PF)%s#oqNjaO;.T;NNoM97!D2:_sF2Ubms@RA7A)4=mCZ*W_jWO[=Q-a"3ps*oV0g"7K_Bgp`]UeI+T:hfEa%9'L0kC3+MJ2k'PueOAnP`b840BEHO@+I4F&c#GcNK+Q1js7;#47p'Vq'u0K+=rD&tJ6'8#Y1p,nLT[5Q5R379Ic@/M1nnc1]'AR4)?0mXirL([Ka.)<jqn^A>oZ+Ue(o)VS`qN5#<#R!ZjJJ!A*V&99X:bTA3).d8E[O$rB'&02QaEHB?1R:jA`=%E*@QJKh6]GFl_COQ68<<!M,QZ@$5D2c$BPh"7BkH>#q\QoC?E"3uOoU2[Q^D*b2cBX"2e<0-T"&:E?H]\eAa*a4b;W,9)1MqpSA@=C%T/6>gA63G5hIelZS@\8un,>J4U7#J`?f:L?iGVZBk1KAsHgL;oOj4\-A8iUeFfaMRsC(ND7IB]+L.Rrcm\^Hb#4ICclC[HYF=bO#T4iTNoX\5&b:<a18Xq>&V/M[!q)<22iBV-gtcL;1Xp[uuX!g9@YBJJfT#FhaCmFAW)Aop&VsIWr^?^W@8(/V]$q:<_<Na!N80VA>ifJ]?NH^VRQWfG?peL4-u6JGUT!)0*IO31dh?k;u8/(sa0["L5]qM&5ej0*hB&M-$pU`Fe-fi9+;Q0C8;tM;p*(ps<Ap6boR,8GUh2p9+Ud$'7g#IeK'PO$(GO!;+=\m)Ao;rrDIN6A=9iJf\YAGY!n]FC6EnUYpJP\#%q$$9T@sm0LAbZLK"6LBeu`_G6pe[Bs]cKIZD.\h3].;g3uda6gbjd]akV[^k]YZJ0<.cOPQl%F\Q4G8RqPB@Vq+'-#pLH.9NK&k5q3k*5=8r_`p`k-"@Z1mp`:3*>_7%Xp[$UW&-(jG0mC..(q.[rg1N;#oFTdq`1p&\i:!K5G/,dY3k's,Uf?]:maX<Zi=UG1V$-Fe`0a,5+U(^6^B(h29mcQ7jCh-=J$kXmdprs$C.1q<m7]4Q.nJr67NW,MU).+*r-FE8Nua<lA#u2"=WIr9]ACP?WDC[<q<56B<&Ak>0IP@q#iJWt)]]44q[?;o269-o7;LQ0nD[@%%'e%JS0a%Tid?B9l=96q@7XjLF"c~>endstream
+endobj
+35 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2335
+>>
+stream
+Gatm<hfIL@&:X@\Z$hMa@:]!4!U2t+'%/O0D$Q9%e)BC"#J&um;bdsCo@N`k4+Y5Q>K1ZG$&gk2I_5LEIOg-%`S]&@TB/I*c0=4^87=pX22+V`d/5Iik%C=4JjHS%*)J=+6ualW?l8X5?B8\_T,#i`K5MC$&LC<$$]!u.Ep=rB&G6McBt?<?c1fof?uJ.u;Z,bm%^Jq=dV_1+,-i0%+`&=iSOA)Q:=:DaGu!P;?![FiRXRbb#R9FTnLp6Xn`VR<^:LkC:1jKGPQYD/7,99iT&tOMr!.CkBK>;]EI)F[3B6jFiU>+d>87#m$jLDa,&Nj@DL[bd+U+Q8$UR@XP'\?o.:M6QD^#ODS:`6P'V+n!qG#OQAR88HWnKAR8nn^E^)D3o0ElqZ/Ujm=F+ijFAEg=BLb.nhK+nKIHr>T1O@K3*f>uBJi5(+(%,1P>FApFLBQ8K<NEHqoND5PWZ<hoSMn%AMFL!Bm<OjYq6`%p\UCBdu8Ze<,MV82TM(htN.rhqZ#]D0"2BB`*QQ!,mTdg^Z/<uMSh8*Bik>kTZ.9:h[J1j2=PD`lr!h*(D0@`]p\JHpYYY2!pENH/C5,f5s$f$uS$'_kRL"L4+U!XQ,MV8t]YGt%]7F5)g\e/,[>"&>a7q_IBYt&4\)i=497M[U#>)B[=H!+)!/3*;Q[=qb,$A>E94ru2LL@r^AA(r:"V326%&903qljR%]""r+JmY?-#Kr>puM!S7Z\;N^>6Bi"s=[.H[rU(7`L/HSjpVe^]p`o)(#B`0i;FccA0!Ug1DLmU-2kjnX\NuM\+%\+[&!.dA)[nhN4UKe[bK@j3:$3ZT$g9O;gh>ebRt25FCCrN_#OFXPCLM"tFTcH=`Y4SbP_;\#D.Aj1<0^&4J1JsY;B\0-2DuAYA&-fU>i$Craa;rr&($n<*n!`aRLGK>q*mZ5*^K@$<ga+'8AFX7-(1.2.TA#]I'[\"Zd;eM`FsSdMP/j>*<J6%Watr??dNVJ&15d?T`%LMR8c%HL.4JdEBA%Y:EL&hp&U+LAL%9.R;[:jl@C?1<N1rm+E<5Xf#I^<!Pk3Q!dJI2Kg)IsT\fcbX^G/0N6ueSfgYQ+,#5_Z46,2]i61:Q_2b8%RD<<"e-`//e*e2XeJ&0XFG"n?0?@@p>VC(obJpK9_b5B%Qu-'3V:"'l%^t(T<1un?B^nNZJu;iGWAZ'-5KRI_:,A?RKC3rbWK8B*2bYHr)5!/q]W<"mHXK^1$5R2OGP6$AQsR2,YE4`UV)W0m@VG-r%8LT;,^d$)+.HN`<p7P_2("h[Q>1Ds&g_8\Z1^r)a6an=db]ndhl!r=Xl8p8B^1M-lb,'MEQn^%,),?jS)(R9p=5`;4)<1E(58X<aQ#SE)N(#s_AmKlJ<e<S]PdlRg!UDQO^)_]9$^+\4'@'cE6D43`krAHLAM=:W&^l<lRp0#YITA#7TNN)!%MU%M@GbgCUCZk`@7K_/k)gV/4sS::6'&1MP,!cd$5:IU67&mk"s$(SP\.Pqh.*W*'CZB]QXb0:''*1U3me7:<#LRee`'II5,!k+huCY:A^fr)gs:q0P3s3@En&b*'YNE4#OaYUWqV*`*DnlN*'L0@<EGJ.%e&gB#!m&gVB`Z,tSLt2]>]$`CXCp>48VnbmAe;%u8K>;l0ST5K`>V`bo`S[S)oKH\+"C_sgW:5,EBThB_iq?/2'Sm<'?;L1UfGq6$bPJ6JrA,A:f9/QD&Q2UM/&qN5'^q\jX`9><,NlT+%[h9jG*#OC],K[NUVTB'bRFuJ//VT0n3i@lcHqccW;[n/J?(0\uAR:c@Hg=DJ@rj8nl4HBSdV:"t#[Dn9#+.9JgXk&O=X`@sfKjW!fC&[6W&?u>Y%0i<]_$1u$)2mLc0p\.\9pt.?pdlNsMY#Qgp^Wj32>TYFCh"-02O?lnSbFAe8T%!d@HoalJj'NlGP-NBNk\U3C4BO\3L6ERqEITacdr-pJDPflS7]s,<[cuH/]>d1IjAGeIT3k5Jb'_5]Ct[uC"rX70EL#U%/VJ<`d@Wbgj$IHIaS!7Q[d6#JE^8aD]Ou`DASN?a('Q/i%4AWN:Jg;dlcgU_#l#Hd*:l`.1EfFC4?#1%6=<,T'=4K-@bpS""JdddgqYq1PXi#rN,9kRcV"^I:&rL+)gj1*i:gg<%OR#S@Pp$I'C:7'_PWg)c_9di@?<9G-W,kB(PO!FA:1+*"87;&-!])]ALAG+23*\KNfdQ>edt@9d$jMa_8tl=-o8;nbe&H&%b>n:4,Y)f^<hf61V37/@H<LbGA5Y;2]sB=MESV!ph<4Z=(H-nR03jc4$Qr^97#$^-Z195[r7X=IY#`Z`)O$aLc-LlsEcsM]2~>endstream
+endobj
+xref
+0 36
+0000000000 65535 f 
+0000000061 00000 n 
+0000000123 00000 n 
+0000000230 00000 n 
+0000000342 00000 n 
+0000000547 00000 n 
+0000000794 00000 n 
+0000000997 00000 n 
+0000001102 00000 n 
+0000001312 00000 n 
+0000001481 00000 n 
+0000001675 00000 n 
+0000001892 00000 n 
+0000002138 00000 n 
+0000002358 00000 n 
+0000002628 00000 n 
+0000002839 00000 n 
+0000003045 00000 n 
+0000003359 00000 n 
+0000003543 00000 n 
+0000003789 00000 n 
+0000003873 00000 n 
+0000004090 00000 n 
+0000004301 00000 n 
+0000004505 00000 n 
+0000004699 00000 n 
+0000004946 00000 n 
+0000005166 00000 n 
+0000005377 00000 n 
+0000005644 00000 n 
+0000005714 00000 n 
+0000006007 00000 n 
+0000006088 00000 n 
+0000007025 00000 n 
+0000009117 00000 n 
+0000011661 00000 n 
+trailer
+<<
+/ID 
+[<15b47a5365ebfb60d66f62d27083aec1><15b47a5365ebfb60d66f62d27083aec1>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 30 0 R
+/Root 29 0 R
+/Size 36
+>>
+startxref
+14088
+%%EOF
